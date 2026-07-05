@@ -1,0 +1,6 @@
+{
+  "name": "Let's Talk English Academy",
+  "description": "Premium English Language Institute offering comprehensive academic, spoken, and IELTS training programs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
